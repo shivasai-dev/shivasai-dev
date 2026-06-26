@@ -27,6 +27,17 @@ Full-stack remote job command center for developers applying to international ro
 - Includes scoring logic, fixtures, docs, tests, and CI.
 - Built to show product thinking around job search workflows, not only UI screens.
 
+### BeaconLite Analytics
+
+[Repository](https://github.com/shivasai-dev/beaconlite-analytics) | [Live demo](https://shivasai-dev.github.io/beaconlite-analytics/)
+
+No-dependency, privacy-first analytics collector and dashboard for self-hosted sites.
+
+- Tracks pageviews and custom events with a tiny browser snippet.
+- Stores append-only JSONL events with no cookies and daily rotating visitor hashes.
+- Includes dashboard views for top pages, referrers, devices, browsers, bounce rate, and recent activity.
+- Built with Node.js APIs, vanilla JavaScript, tests, CI, GitHub Pages, and privacy/architecture docs.
+
 ### RepoReel Studio
 
 [Repository](https://github.com/shivasai-dev/reporeel-studio) | [Live demo](https://shivasai-dev.github.io/reporeel-studio/)
