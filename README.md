@@ -27,6 +27,17 @@ Full-stack remote job command center for developers applying to international ro
 - Includes scoring logic, fixtures, docs, tests, and CI.
 - Built to show product thinking around job search workflows, not only UI screens.
 
+### RepoReel Studio
+
+[Repository](https://github.com/shivasai-dev/reporeel-studio) | [Live demo](https://shivasai-dev.github.io/reporeel-studio/)
+
+Creator tool that turns GitHub repos into carousel slides, YouTube Shorts scripts, captions, and launch checklists.
+
+- Local-first browser app with live carousel preview and post kit generation.
+- Includes editable sample data inspired by open-source alternative posts.
+- Adds claim warnings so pricing and savings comparisons are verified before publishing.
+- Built with vanilla JavaScript, reusable generator logic, docs, tests, CI, and GitHub Pages.
+
 ## What I Work With
 
 - Frontend: accessible interfaces, responsive layouts, interactive dashboards, animation with purpose.
